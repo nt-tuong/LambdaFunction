@@ -6,7 +6,7 @@ Description: >
 Parameters:
   DbHost:
     Type: String
-    Default: "192.168.1.84"
+    Default: "192.168.20.7"
     Description: Endpoint cua Postgres (vi du RDS endpoint)
   DbPort:
     Type: String
